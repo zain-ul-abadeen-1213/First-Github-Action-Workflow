@@ -1,0 +1,13 @@
+name: Zain ul Abadeen
+
+on:
+ push:
+  branches: [ main ]
+
+ jobs:
+  demo:
+   runs-on: ubuntu-latest
+
+   steps:
+     - name: Greetings
+       run: echo "Hello from Apun"
